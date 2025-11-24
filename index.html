@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+  <title>Mājaslapa ar kartēm</title>
+</head>
+<body>
+
+  <header>
+    <h1>Mana vietne</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Manā lapā!</h2>
+      <p>teksts</p>
+      <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Attēls">
+    </section>
+
+    <section class="search-section">
+      <input type="text" id="searchInput" placeholder="Meklēt produktus...">
+    </section>
+
+    <section class="card-container">
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Produkts 1">
+        <div class="card-content">
+          <h3>Produkts 1</h3>
+          <p>Apraksts par pirmo produktu.</p>
+          <button>Pirkt</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Produkts 2">
+        <div class="card-content">
+          <h3>Produkts 2</h3>
+          <p>Apraksts par otro produktu.</p>
+          <button>Pirkt</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Produkts 3">
+        <div class="card-content">
+          <h3>Produkts 3</h3>
+          <p>Apraksts par trešo produktu.</p>
+          <button>Pirkt</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form">
+      <h2>Sazinies ar mums</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Vārds:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">E-pasts:</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Ziņojums:</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button type="submit">Sūtīt</button>
+        <p id="formMessage"></p>
+      </form>
+    </section>
+  </main>
+
+  <aside>
+    <h3>Saistītie raksti</h3>
+    <ul>
+      <li><a href="#">Raksts 1</a></li>
+      <li><a href="#">Raksts 2</a></li>
+      <li><a href="#">Raksts 3</a></li>
+    </ul>
+  </aside>
+
+  <footer>
+    <p>&copy; 2025 Mana vietne. AAK.</p>
+  </footer>
+</body>
+</html>

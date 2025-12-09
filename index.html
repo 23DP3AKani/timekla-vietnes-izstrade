@@ -4,39 +4,72 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
-  <script defer src="main.js"></script>
+  <script src="main.js" defer></script>
   <title>Mājaslapa ar kartēm</title>
 </head>
 <body>
 
-  <header>
-    <h1>Mana vietne</h1>
-    <nav>
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<header>
+  <h1>Mana vietne</h1>
+
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#intro">About</a></li>
+
+      <li class="dropdown">
+        <a href="#navigation" class="dropbtn">Navigacija ▾</a>
+        <div class="dropdown-content">
+          <a href="#navigation">1. Raksts</a>
+          <a href="#navigation">2. Raksts</a>
+          <a href="#navigation">3. Raksts</a>
+        </div>
+      </li>
+
+      <li>
+        <a href="#contactForm">Contact</a>
+      </li>
+    </ul>
+
+    <button id="darkModeBtn">Dark mode</button>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
 
   <main>
-    <section class="intro">
+    <section class="intro" id="intro">
       <h2>Manā lapā!</h2>
       <p>teksts</p>
       <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Attēls">
+      <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Attēls">
+      <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Attēls">
+      <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Attēls">
+    </section>
+
+    <section id="navigation">
+      <h2>Pakalpojumi</h2>
+      <p>Šeit būs informācija par pakalpojumiem.</p>
     </section>
 
     <section class="search-section">
       <input type="text" id="searchInput" placeholder="Meklēt produktus...">
+      <ul id="searchHistory"></ul>
+      <button id="clearHistoryBtn" class="clear-btn">Dzēst vēsturi</button>
     </section>
 
     <section class="card-container">
+
       <div class="card">
         <img src="https://www.shutterstock.com/image-vector/default-ui-image-placeholder-wireframes-600nw-1037719192.jpg" alt="Produkts 1">
         <div class="card-content">
           <h3>Produkts 1</h3>
           <p>Apraksts par pirmo produktu.</p>
+          <button class="learnMoreBtn">Learn More</button>
           <button>Pirkt</button>
         </div>
       </div>
@@ -46,6 +79,7 @@
         <div class="card-content">
           <h3>Produkts 2</h3>
           <p>Apraksts par otro produktu.</p>
+          <button class="learnMoreBtn">Learn More</button>
           <button>Pirkt</button>
         </div>
       </div>
@@ -55,6 +89,7 @@
         <div class="card-content">
           <h3>Produkts 3</h3>
           <p>Apraksts par trešo produktu.</p>
+          <button class="learnMoreBtn">Learn More</button>
           <button>Pirkt</button>
         </div>
       </div>
@@ -90,5 +125,16 @@
   <footer>
     <p>&copy; 2025 Mana vietne. AAK.</p>
   </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="modalClose" class="close">&times;</span>
+      <img id="modalImg" src="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+      <a id="modalLink" href="#" target="_blank">Skatīt pilnu rakstu</a>
+    </div>
+  </div>
+
 </body>
 </html>
